@@ -1,3 +1,4 @@
+
 /**
  * Exercise (Chapter 2: Classes) — ordering objects with {@code Comparable}.
  *
@@ -10,34 +11,34 @@
  */
 public class Word implements Comparable<Word> {
 
-  private final String text;
+    private final String text;
 
-  /**
-   * Creates a word.
-   *
-   * @param text the word's text
-   */
-  public Word(String text) {
-    this.text = text;
-  }
+    /**
+     * Creates a word.
+     *
+     * @param text the word's text
+     */
+    public Word(String text) {
+        this.text = text;
+    }
 
-  public String getText() {
-    return text;
-  }
+    public String getText() {
+        return text;
+    }
 
-  /**
-   * Compares this word with {@code other} by length. Returns a negative number
-   * if this word is shorter than {@code other}, a positive number if it is
-   * longer, and 0 if they have the same length.
-   *
-   * @param other the word to compare with
-   * @return negative, zero, or positive as this word is shorter, the same
-   *     length, or longer than other
-   */
-  @Override
-  public int compareTo(Word other) {
-    // TODO: String has a .length() method. The difference of the two lengths is
-    //       already negative / zero / positive in the right cases.
-    return 0;
-  }
+    /**
+     * Compares this word with {@code other} by length. Returns a negative number
+     * if this word is shorter than {@code other}, a positive number if it is
+     * longer, and 0 if they have the same length.
+     *
+     * @param other the word to compare with
+     * @return negative, zero, or positive as this word is shorter, the same
+     *     length, or longer than other
+     */
+    @Override
+    public int compareTo(Word other) {
+        // TODO: String has a .length() method. The difference of the two lengths is
+        //       already negative / zero / positive in the right cases.
+        return this.text.length() - other.text.length();
+    }
 }
